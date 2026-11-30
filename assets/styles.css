@@ -270,8 +270,8 @@ a:hover { text-decoration-thickness: .12em; }
   border-radius: 11% / 5.3%;
 }
 
-.hero-art .phone { position: absolute; width: 38%; padding: 4px; }
-.hero-phone-back { top: 12%; left: 18%; transform: rotate(-13deg); }
+.hero-art .phone { position: absolute; width: 36%; padding: 4px; }
+.hero-phone-back { top: 9%; left: 18%; transform: rotate(-13deg); }
 .hero-phone-front { top: 7%; right: 17%; transform: rotate(10deg); }
 
 .showcase {
