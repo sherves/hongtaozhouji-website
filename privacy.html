@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="zh-CN" data-lang="zh">
+<html lang="zh-Hans" data-lang="zh">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
@@ -14,17 +14,17 @@
     <div class="container nav-inner">
       <a class="brand-link" href="./index.html">
         <img src="./assets/app-icon.png" width="32" height="32" alt="">
-        <span class="lang-zh">羽球记 · BirdieCut</span>
-        <span class="lang-en">BirdieCut</span>
+        <span class="lang-zh">成都宏涛舟楫 · 羽球记</span>
+        <span class="lang-en">Hongtao Zhouji · BirdieCut</span>
       </a>
       <nav class="nav-links">
-        <a href="./index.html"><span class="lang-zh">产品首页</span><span class="lang-en">Home</span></a>
+        <a href="./index.html"><span class="lang-zh">公司首页</span><span class="lang-en">Company Home</span></a>
         <a href="./support.html"><span class="lang-zh">技术支持</span><span class="lang-en">Support</span></a>
         <a aria-current="page" href="./privacy.html"><span class="lang-zh">隐私政策</span><span class="lang-en">Privacy</span></a>
         <a href="./terms.html"><span class="lang-zh">用户协议</span><span class="lang-en">Terms</span></a>
       </nav>
       <button class="lang-btn" id="langToggle" type="button" hidden>
-        <span class="lang-zh" lang="en">EN</span><span class="lang-en" lang="zh-CN">中文</span>
+        <span class="lang-zh" lang="en">EN</span><span class="lang-en" lang="zh-Hans">中文</span>
       </button>
     </div>
   </header>
@@ -34,16 +34,16 @@
       <div class="lang-zh">
         <h1>隐私政策</h1>
         <div class="doc-meta">
-          生效日期：2026 年 11 月 30 日 ｜ 运营主体：<strong>成都宏涛舟楫广告有限公司</strong> ｜ 适用产品：羽球记（BirdieCut）
+          生效日期：2026 年 12 月 4 日 ｜ 运营主体：<strong>成都宏涛舟楫广告有限公司</strong> ｜ 适用产品：羽球记（BirdieCut）
         </div>
 
         <div class="highlight-note">
-          <strong>核心隐私承诺：</strong>羽球记（BirdieCut）是一款 100% 端侧离线视频处理应用。您录制的比赛视频、从相册导入的素材、回合剪辑与比分记录均<strong>仅保存在您的苹果设备本机</strong>，绝不上传至任何外部服务器，也无需注册登录账号。
+          <strong>核心隐私承诺：</strong>羽球记（BirdieCut）在设备上离线完成 100% 的视频处理。应用将比赛视频、回合剪辑与比分记录<strong>保存在本机</strong>，从不上传这些数据。使用羽球记无需注册或登录账号。
         </div>
 
         <h2>1. 我们如何处理您的视频、音频与球局数据</h2>
         <ul>
-          <li><strong>本地 AI 识别与剪辑</strong>：所有回合检测、时间轴缩略图生成、动态记分牌渲染与视频合成导出，均完全在您的 iPhone / iPad / Mac 本机执行。</li>
+          <li><strong>本地 AI 识别与剪辑。</strong> 羽球记支持 iPhone 与 Apple Watch。回合检测、时间轴缩略图生成、动态记分牌渲染与视频合成导出均在 iPhone 本机离线执行。</li>
           <li><strong>零拷贝相册读取</strong>：当您选择「从相册导入」时，应用仅通过苹果官方 Photos 框架直接读取所选视频，不向任何第三方发送图像或音视频内容。</li>
           <li><strong>Apple Watch 联动</strong>：手机与手表之间的实时比分、好球收藏和遥控信号仅通过苹果本地 WatchConnectivity 加密通道在您的配对设备间传输。</li>
         </ul>
@@ -53,21 +53,29 @@
           <li><strong>相机权限</strong>：仅在您主动开启「录制实时识别」拍摄羽毛球比赛时使用。</li>
           <li><strong>麦克风权限</strong>：仅在拍摄比赛录像时同步收录击球声与现场比赛音效。</li>
           <li><strong>照片库读写权限</strong>：用于读取您主动选择的比赛视频，并将您主动导出的成片、单回合片段、高光集锦及赛后战报长图保存到系统相册。</li>
+          <li><strong>HealthKit（Apple Watch 健康权限 · 完全可选）。</strong> 经您授权后，羽球记可在 Apple Watch 上记录羽毛球体能训练、读取心率与活动能量（千卡），并可按您选择通过本地 WatchConnectivity 同步至已配对的本人 iPhone，用于标记高光回合。拒绝授权不影响录制、记分、AI 剪辑或导出。所有健康数据副本仅保存在您配对设备本机的 <code>LocalHealthMetrics</code> 目录中，并排除在 iCloud 备份之外，绝不上传任何服务器，绝不用于广告或营销，也绝不与第三方共享。仅当您主动选择保存或分享时，应用才会保存或分享含心率摘要的赛后战报。</li>
         </ul>
-        <p>您随时可以在系统「设置 → 羽球记」中撤回上述任一权限。</p>
+        <p>您可在 iPhone 的「设置 → 羽球记」中撤回相机、麦克风和照片图库权限。撤回健康权限的步骤见第 5 节。</p>
 
-        <h2>3. 匿名功能使用统计（不含任何个人身份信息）</h2>
-        <p>为了解应用整体版本稳定性及核心功能使用频次、持续改进产品体验，我们使用隐私优先的分析服务 <strong>TelemetryDeck</strong> 仅收集完全匿名化的聚合事件计数（例如应用启动次数、导出完成事件、应用版本号与系统版本）。</p>
+        <h2>3. 零第三方统计、广告与联网边界</h2>
+        <p>羽球记没有自建业务服务器，不集成任何第三方统计、广告或数据经纪商 SDK，也不进行跨应用追踪。应用仅在以下情形使用网络或设备间通信：</p>
         <ul>
-          <li><strong>绝不收集</strong>：姓名、手机号、邮箱、设备广告标识符（IDFA）、精准定位、IP 追踪画像、视频内容、文件名、选手名或任何可识别您个人身份的信息。</li>
-          <li><strong>不用于广告与跨应用追踪</strong>：我们不接入任何第三方广告 SDK，不向第三方出售或共享用户数据。</li>
+          <li>通过 Apple StoreKit 2 处理购买和验证收据。</li>
+          <li>您主动从 iCloud 照片导入视频时，由系统下载所选原片。</li>
+          <li>通过本地 WatchConnectivity 在已配对的 iPhone 与 Apple Watch 之间通信。</li>
+          <li>您主动点击法律文件链接或电子邮件链接时，由系统打开相应页面或邮件应用。</li>
         </ul>
 
         <h2>4. 应用内购买与支付</h2>
         <p>BirdieCut Pro 订阅与终身买断均完全通过苹果官方 App Store（StoreKit 2）完成支付与本机加密收据验证，本公司无法获取也绝不存储您的银行卡号或 Apple ID 付款凭据。</p>
 
         <h2>5. 数据留存与删除</h2>
-        <p>您的所有球局项目、自定义队名与缓存均存储在设备本地应用沙盒内。您可以在应用内随时删除单场球局、在「我的 → 本地存储与缓存」中清理缓存，或卸载应用以彻底清除全部本地数据。</p>
+        <p>您的球局项目、自定义队名与缓存存储在设备本地的应用沙盒内。您可以在应用内删除单场球局，在「我的 → 本地存储与缓存」中清理缓存，或卸载应用以清除应用沙盒中的数据。</p>
+        <ul>
+          <li><strong>撤回健康权限。</strong> 在 iPhone 的「设置 → 健康 → 数据访问与设备 → 羽球记」中关闭相应的读取和写入权限。</li>
+          <li><strong>删除羽球记本地健康数据。</strong> 在应用内打开「我的 → 本地存储与缓存 → 清除本地健康与心率数据」，删除羽球记保存的本地副本。</li>
+          <li><strong>删除 Apple 健康记录。</strong> 打开 iPhone 上的「健康」App，搜索「体能训练」，轻点「显示所有数据」。在羽球记写入的记录上向左轻扫，再轻点「删除」。</li>
+        </ul>
 
         <h2>6. 联系我们</h2>
         <p>如您对本隐私政策有任何疑问、建议或个人信息权利诉求，请通过以下方式联系我们：</p>
@@ -81,16 +89,16 @@
       <div class="lang-en">
         <h1>Privacy Policy</h1>
         <div class="doc-meta">
-          Effective Date: November 30, 2026 ｜ Developer: <strong>Chengdu Hongtao Zhouji Advertising Co., Ltd.</strong> ｜ Product: BirdieCut
+          Effective Date: December 4, 2026 ｜ Developer: <strong>Chengdu Hongtao Zhouji Advertising Co., Ltd.</strong> ｜ Product: BirdieCut
         </div>
 
         <div class="highlight-note">
-          <strong>Privacy-First Promise:</strong> BirdieCut processes 100% of your badminton videos, audio, rallies, and scores directly on your Apple device. Your videos never leave your device, and no account sign-up is required.
+          <strong>Our privacy commitment.</strong> 100% of BirdieCut’s video processing runs offline on your device. The app stores match videos, rally edits, and scores locally and never uploads them. You can use BirdieCut without creating or signing in to an account.
         </div>
 
         <h2>1. On-Device Video, Audio &amp; Match Data</h2>
         <ul>
-          <li><strong>100% Local AI Processing:</strong> Rally detection, timeline thumbnails, scoreboard overlays, and video exports run entirely on your iPhone, iPad, or Mac.</li>
+          <li><strong>On-device AI processing and editing.</strong> BirdieCut supports iPhone and Apple Watch. Rally detection, timeline thumbnails, scoreboard overlays, and video exports run offline on your iPhone.</li>
           <li><strong>Zero-Copy Photos Access:</strong> Videos selected from Photos are read locally via Apple's Photos framework without uploading media to any server.</li>
           <li><strong>Apple Watch Sync:</strong> Live scores, highlight stars, and shutter controls transfer strictly between your paired Apple devices via Apple WatchConnectivity.</li>
         </ul>
@@ -100,21 +108,29 @@
           <li><strong>Camera:</strong> Used solely when you record a badminton match in Live AI Recording mode.</li>
           <li><strong>Microphone:</strong> Used solely during match recording to capture shuttlecock hits and court audio.</li>
           <li><strong>Photos Library:</strong> Used to read videos you explicitly select and to save exported videos, rally clips, highlight reels, and report cards to Photos.</li>
+          <li><strong>HealthKit (Apple Watch health permissions, entirely optional).</strong> With your permission, BirdieCut records badminton workouts on Apple Watch, reads heart rate and active energy (kcal), and can optionally sync locally to your own paired iPhone via WatchConnectivity to mark highlight rallies. Declining access leaves recording, scoring, AI editing, and export available. All local copies stay strictly on your paired devices in the <code>LocalHealthMetrics</code> directory (excluded from iCloud backup) and are never uploaded to any server, used for advertising or marketing, or shared with third parties. The app saves or shares a post-match report card containing a heart-rate summary only when you choose to save or share it.</li>
         </ul>
-        <p>You can revoke any permission at any time in iOS Settings → BirdieCut.</p>
+        <p>You can revoke camera, microphone, and Photos permissions in iOS Settings → BirdieCut. See Section 5 for health permissions.</p>
 
-        <h2>3. Privacy-Preserving Anonymous Analytics</h2>
-        <p>To understand aggregate stability and feature usage (such as app version and feature counts), BirdieCut uses privacy-first <strong>TelemetryDeck</strong> with double-hashed anonymous signals.</p>
+        <h2>3. Zero Third-Party Analytics, Ads &amp; Network Boundary</h2>
+        <p>BirdieCut operates without any self-hosted business servers, third-party analytics, advertising or data-broker SDKs, or cross-app tracking. The app uses network access or device-to-device communication only in these cases:</p>
         <ul>
-          <li><strong>We NEVER collect:</strong> Names, emails, phone numbers, IDFA, location, personal profiles, video files, filenames, or player names.</li>
-          <li><strong>No Ads or Cross-App Tracking:</strong> BirdieCut contains zero ad SDKs and never sells or shares user data.</li>
+          <li>Apple StoreKit 2 handles purchases and receipt verification.</li>
+          <li>Apple Photos downloads the selected original from iCloud Photos when you initiate an import.</li>
+          <li>Local WatchConnectivity exchanges messages between your paired iPhone and Apple Watch.</li>
+          <li>Tapping a legal or email link opens the page or email app through the system.</li>
         </ul>
 
         <h2>4. In-App Purchases</h2>
         <p>BirdieCut Pro purchases and subscriptions are handled exclusively by Apple App Store (StoreKit 2). We never receive or store your payment card details.</p>
 
         <h2>5. Data Control &amp; Deletion</h2>
-        <p>All match projects and preferences are stored locally on your device. You may delete any match, clear cache in Profile → Storage &amp; Cache, or uninstall the app at any time to erase all local data.</p>
+        <p>Match projects, custom team names, and caches stay in the app’s local storage. You can delete individual matches, clear the cache in Profile → Storage &amp; Cache, or uninstall BirdieCut to erase its local app storage.</p>
+        <ul>
+          <li><strong>Revoke health permissions.</strong> Go to iOS Settings → Health → Data Access &amp; Devices → BirdieCut and turn off the relevant read and write permissions.</li>
+          <li><strong>Delete BirdieCut’s local health data.</strong> Go to Profile → Storage &amp; Cache → Clear Local Health &amp; Heart Rate Data in BirdieCut to delete the app’s local copies.</li>
+          <li><strong>Delete Apple Health records.</strong> Open the Health app on your iPhone, search for Workouts, and tap Show All Data. Swipe left on a record written by BirdieCut and tap Delete.</li>
+        </ul>
 
         <h2>6. Contact Us</h2>
         <p>For any privacy questions or requests, please contact:</p>
@@ -131,7 +147,7 @@
     <div class="container footer-inner">
       <div>© 2026 <span class="lang-zh">成都宏涛舟楫广告有限公司</span><span class="lang-en">Chengdu Hongtao Zhouji Advertising Co., Ltd.</span></div>
       <nav class="footer-links">
-        <a href="./index.html"><span class="lang-zh">首页</span><span class="lang-en">Home</span></a>
+        <a href="./index.html"><span class="lang-zh">公司首页</span><span class="lang-en">Company Home</span></a>
         <a href="./support.html"><span class="lang-zh">技术支持</span><span class="lang-en">Support</span></a>
         <a href="./terms.html"><span class="lang-zh">用户协议</span><span class="lang-en">Terms</span></a>
       </nav>
